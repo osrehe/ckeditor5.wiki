@@ -1,0 +1,1 @@
+[Adaptador de carga de imágenes personalizadas](https://ckeditor.com/docs/ckeditor5/latest/framework/guides/deep-dive/upload-adapter.html#the-anatomy-of-the-adapter)
